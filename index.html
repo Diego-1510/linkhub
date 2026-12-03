@@ -1,0 +1,1600 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkHub | Education Without Barriers</title>
+<style>
+:root{
+ --navy:#142b49;
+ --blue:#203e61;
+ --gold:#c49a45;
+ --cream:#f5f0e6;
+ --white:#fff;
+ --ink:#293747;
+ --muted:#697586;
+ --line:#e6e2d9;
+ --green:#34745b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f6;color:var(--ink);font-family:Arial,sans-serif;line-height:1.6}
+header{background:var(--navy);color:white;padding:15px 4%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:20;box-shadow:0 3px 12px #0002}
+.brand{font-family:Georgia,serif;font-size:30px;font-weight:bold;white-space:nowrap}
+.brand span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+nav button{background:transparent;color:white;border:0;padding:9px 10px;border-radius:5px;font-size:12px;cursor:pointer}
+nav button:hover,nav button.active{background:#ffffff20;color:#f2d69a}
+main{max-width:1300px;margin:auto;padding:30px 4% 70px}
+.page{display:none}
+.page.active{display:block}
+h1,h2,h3{font-family:Georgia,serif;color:var(--navy);line-height:1.25}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:30px}
+h3{font-size:21px}
+p{margin-top:7px}
+button,.btn{cursor:pointer;border:0;border-radius:6px;padding:11px 17px;background:var(--navy);color:white;font-weight:bold}
+button:hover,.btn:hover{filter:brightness(1.15)}
+button.gold{background:var(--gold);color:var(--navy)}
+button.light{background:var(--cream);color:var(--navy)}
+button.outline{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8dce1;border-radius:6px;font:inherit;background:white}
+textarea{min-height:110px}
+label{display:block;font-weight:bold;font-size:13px;margin:10px 0 5px}
+.hero{background:linear-gradient(115deg,#142b49f5,#203e61e8);color:white;padding:70px 7%;border-radius:13px;margin-bottom:30px}
+.hero h1{color:white;max-width:750px;font-size:clamp(38px,6vw,61px);margin:10px 0 18px}
+.hero p{font-size:18px;color:#e5eaf0;max-width:700px}
+.eyebrow{color:var(--gold);font-weight:bold;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:10px;padding:22px;box-shadow:0 3px 12px #162c4508}
+.card p{color:var(--muted);font-size:14px}
+.icon{font-size:29px}
+.stat{font: bold 31px Georgia,serif;color:var(--navy)}
+.section{margin:38px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}
+.goldline{height:3px;background:var(--gold);width:55px;margin:12px 0}
+.tag{display:inline-block;background:var(--cream);color:var(--navy);padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin:3px}
+.notice{padding:15px 18px;background:#fff8e9;border-left:4px solid var(--gold);border-radius:5px;margin:15px 0}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+footer{background:var(--navy);color:#dfe6ed;padding:35px 5%;text-align:center}
+footer strong{font:27px Georgia,serif;color:white}
+footer span{color:var(--gold)}
+@media(max-width:850px){
+ header{align-items:flex-start;flex-direction:column}
+ nav{justify-content:flex-start}
+ nav button{padding:8px;font-size:11px}
+ .hero{padding:45px 7%}
+}
+@media(max-width:550px){
+ main{padding:20px 4% 50px}
+ .grid{grid-template-columns:1fr}
+ .section-head{display:block}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="brand">Link<span>Hub</span></div>
+ <nav id="navigation">
+  <button data-page="home" class="active">Home</button>
+  <button data-page="hubs">Find a Hub</button>
+  <button data-page="programme">Main Programme</button>
+  <button data-page="learning">Independent Learning</button>
+  <button data-page="teachers">Teachers</button>
+  <button data-page="dashboard">Dashboard</button>
+  <button data-page="support">Financial Support</button>
+  <button data-page="award">Final Award</button>
+  <button data-page="about">About</button>
+  <button data-page="contact">Contact</button>
+ </nav>
+</header>
+
+<main>
+
+<section id="home" class="page active">
+ <div class="hero">
+  <div class="eyebrow">Education without barriers</div>
+  <h1>Your background shouldn't determine your future.</h1>
+  <p>LinkHub connects people to opportunity through accessible learning hubs, supportive teachers and flexible education across Spain.</p>
+  <button class="gold" data-page="programme">Explore our programme</button>
+  <button class="light" data-page="hubs">Find a learning hub</button>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <div class="icon">🎓</div>
+   <div class="stat">2–5 years</div>
+   <h3>Flexible pathways</h3>
+   <p>Programme duration depends on the subject and pathway chosen.</p>
+  </div>
+  <div class="card">
+   <div class="icon">📚</div>
+   <div class="stat">10 subjects</div>
+   <h3>Learning choices</h3>
+   <p>Explore a broad range of academic and practical subjects.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🌍</div>
+   <div class="stat">Across Spain</div>
+   <h3>Local learning hubs</h3>
+   <p>A proposed network designed to make education more accessible.</p>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="eyebrow">Our mission</div>
+  <h2>Opportunity should be accessible to everyone.</h2>
+  <div class="goldline"></div>
+  <p>LinkHub is an enterprise concept designed to reduce barriers to education. By combining local learning spaces, structured programmes and independent online learning, LinkHub aims to help students build knowledge, confidence and skills.</p>
+ </div>
+
+ <div class="section">
+  <div class="eyebrow">Explore LinkHub</div>
+  <h2>Education designed around opportunity</h2>
+  <div class="grid">
+   <div class="card">
+    <div class="icon">📍</div>
+    <h3>Find your hub</h3>
+    <p>Explore proposed learning locations across Spain.</p>
+    <button data-page="hubs">Explore hubs</button>
+   </div>
+   <div class="card">
+    <div class="icon">💻</div>
+    <h3>Study independently</h3>
+    <p>Access lessons, quizzes, revision and learning resources.</p>
+    <button data-page="learning">Open learning centre</button>
+   </div>
+   <div class="card">
+    <div class="icon">🤝</div>
+    <h3>Get support</h3>
+    <p>Learn about the proposed financial support model.</p>
+    <button data-page="support">View support</button>
+   </div>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="eyebrow">How it works</div>
+  <h2>A pathway towards new opportunities</h2>
+  <div class="grid">
+   <div class="card"><div class="stat">01</div><h3>Discover</h3><p>Explore learning hubs and subjects that interest you.</p></div>
+   <div class="card"><div class="stat">02</div><h3>Learn</h3><p>Access structured education and independent learning.</p></div>
+   <div class="card"><div class="stat">03</div><h3>Develop</h3><p>Build knowledge, skills and confidence.</p></div>
+   <div class="card"><div class="stat">04</div><h3>Progress</h3><p>Work towards future education and career opportunities.</p></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="eyebrow">Our ambition</div>
+  <h2>Connecting people to opportunity.</h2>
+  <p>LinkHub aims to make quality learning more accessible, regardless of a student's financial background. It focuses on education, social mobility, human capital and long-term economic opportunity.</p>
+ </div>
+
+ <div class="notice">
+  <strong>Prototype notice:</strong> LinkHub is an educational enterprise proposal. Locations, courses, funding and student services shown here are illustrative, not currently operating services.
+ </div>
+</section>
+
+<!-- PART 2 AND PART 3 WILL BE ADDED BELOW -->
+
+
+<section id="hubs" class="page">
+ <div class="eyebrow">Learning locations</div>
+ <h1>Find a LinkHub</h1>
+ <p>Explore proposed learning hubs across Spain. These locations are examples for the enterprise prototype, not confirmed operating centres.</p>
+ <div class="card">
+  <label for="hubSearch">Search by city</label>
+  <input id="hubSearch" placeholder="Try Madrid, Barcelona, Valencia...">
+  <label for="hubSubject">Filter by subject</label>
+  <select id="hubSubject">
+   <option value="">All subjects</option>
+   <option>Economics</option><option>Business</option><option>Mathematics</option>
+   <option>English</option><option>Computer Science</option><option>Sciences</option>
+   <option>Languages</option>
+  </select>
+ </div>
+ <div class="notice">The map below is a simplified illustration of proposed locations, not a live geographic map.</div>
+ <div class="grid" id="hubList">
+  <div class="card hub" data-city="Madrid" data-subject="Economics Business Mathematics English Computer Science"><h3>📍 Madrid</h3><p>Proposed central learning hub</p><span class="tag">Economics</span><span class="tag">Business</span><span class="tag">Technology</span><p class="small">Example facilities: study rooms, computer access and group learning spaces.</p></div>
+  <div class="card hub" data-city="Barcelona" data-subject="Business English Languages Computer Science"><h3>📍 Barcelona</h3><p>Proposed coastal learning hub</p><span class="tag">Business</span><span class="tag">Languages</span><span class="tag">Computing</span><p class="small">Example facilities: classrooms, digital learning and collaborative study areas.</p></div>
+  <div class="card hub" data-city="Valencia" data-subject="Mathematics Biology Chemistry English"><h3>📍 Valencia</h3><p>Proposed eastern learning hub</p><span class="tag">Mathematics</span><span class="tag">Biology</span><span class="tag">English</span><p class="small">Example facilities: study spaces and science learning resources.</p></div>
+  <div class="card hub" data-city="Seville" data-subject="History Languages Economics Business"><h3>📍 Seville</h3><p>Proposed southern learning hub</p><span class="tag">History</span><span class="tag">Languages</span><span class="tag">Economics</span><p class="small">Example facilities: teaching rooms and student support spaces.</p></div>
+  <div class="card hub" data-city="Zaragoza" data-subject="Physics Mathematics Computer Science"><h3>📍 Zaragoza</h3><p>Proposed north-eastern learning hub</p><span class="tag">Physics</span><span class="tag">Mathematics</span><span class="tag">Computing</span><p class="small">Example facilities: technology rooms and independent study spaces.</p></div>
+  <div class="card hub" data-city="Malaga" data-subject="English Business Biology Languages"><h3>📍 Malaga</h3><p>Proposed southern coastal hub</p><span class="tag">English</span><span class="tag">Business</span><span class="tag">Biology</span><p class="small">Example facilities: classrooms, digital resources and group study areas.</p></div>
+ </div>
+ <p id="hubEmpty" class="notice" style="display:none">No example hubs match your search.</p>
+</section>
+
+<section id="programme" class="page">
+ <div class="eyebrow">Structured education</div>
+ <h1>The Main Programme</h1>
+ <p>A proposed structured learning pathway lasting between two and five years, depending on the subject, course and assessment requirements.</p>
+ <div class="grid">
+  <div class="card"><div class="stat">2–5</div><h3>Years of study</h3><p>Duration varies by programme.</p></div>
+  <div class="card"><div class="stat">10</div><h3>Subject areas</h3><p>Academic and practical learning choices.</p></div>
+  <div class="card"><div class="stat">1</div><h3>Learning journey</h3><p>Lessons, projects, assessments and teacher support.</p></div>
+ </div>
+ <div class="section">
+  <h2>Explore programme subjects</h2>
+  <div class="grid">
+   <div class="card"><h3>Economics</h3><p>Markets, scarcity, opportunity cost and economic decision-making.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Business</h3><p>Enterprise, marketing, finance and business strategy.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Mathematics</h3><p>Numeracy, algebra, statistics and problem-solving.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>English</h3><p>Communication, comprehension, writing and analysis.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Computer Science</h3><p>Programming concepts, digital systems and computational thinking.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Biology</h3><p>Living organisms, ecosystems and human biology.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Chemistry</h3><p>Matter, reactions and scientific investigation.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Physics</h3><p>Energy, forces, motion and the physical world.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>History</h3><p>Historical events, evidence and changing societies.</p><span class="tag">Example course</span></div>
+   <div class="card"><h3>Languages</h3><p>Communication, vocabulary and cultural understanding.</p><span class="tag">Example course</span></div>
+  </div>
+ </div>
+ <div class="section">
+  <h2>How the programme works</h2>
+  <div class="grid">
+   <div class="card"><h3>1. Choose a pathway</h3><p>Explore subjects and select a proposed programme.</p></div>
+   <div class="card"><h3>2. Attend lessons</h3><p>Learn through structured teaching and guided activities.</p></div>
+   <div class="card"><h3>3. Complete assessments</h3><p>Demonstrate understanding through projects, tests and assignments.</p></div>
+   <div class="card"><h3>4. Review progress</h3><p>Receive feedback and support from teachers.</p></div>
+  </div>
+ </div>
+ <div class="notice">Course durations, entry requirements and formal recognition would need to be established through appropriate educational and legal arrangements before a real programme could operate.</div>
+ <button data-page="learning">Explore independent learning</button>
+</section>
+
+<section id="learning" class="page">
+ <div class="eyebrow">Learn at your own pace</div>
+ <h1>Independent Learning Centre</h1>
+ <p>A separate learning resource area for students who want to practise, revise and explore topics independently. It is not the same as enrolment in the main 2–5 year programme.</p>
+ <div class="grid">
+  <div class="card"><div class="icon">📖</div><h3>Lesson library</h3><p>Explore explanations and topic lessons.</p></div>
+  <div class="card"><div class="icon">🧠</div><h3>Practice zone</h3><p>Test your understanding with interactive questions.</p></div>
+  <div class="card"><div class="icon">📈</div><h3>Learning progress</h3><p>Track lessons completed in this browser.</p></div>
+ </div>
+ <div class="section">
+  <div class="section-head"><div><div class="eyebrow">Your learning space</div><h2>Learning dashboard</h2></div></div>
+  <div class="grid">
+   <div class="card"><div class="stat" id="lessonCount">0</div><h3>Lessons completed</h3><p>Your completed sample lessons.</p></div>
+   <div class="card"><div class="stat" id="quizCount">0</div><h3>Quizzes attempted</h3><p>Your practice activity.</p></div>
+   <div class="card"><div class="stat" id="savedCount">0</div><h3>Saved lessons</h3><p>Lessons bookmarked for later.</p></div>
+  </div>
+ </div>
+ <div class="section">
+  <h2>Subject libraries</h2>
+  <div class="grid">
+   <div class="card"><h3>Economics</h3><p>Scarcity, opportunity cost, supply and demand, markets.</p><button class="lesson-open" data-lesson="economics">Open lessons</button></div>
+   <div class="card"><h3>Business</h3><p>Enterprise, business ownership, marketing and finance.</p><button class="lesson-open" data-lesson="business">Open lessons</button></div>
+   <div class="card"><h3>Mathematics</h3><p>Percentages, algebra, statistics and graphs.</p><button class="lesson-open" data-lesson="maths">Open lessons</button></div>
+   <div class="card"><h3>English</h3><p>Reading, writing, vocabulary and communication.</p><button class="lesson-open" data-lesson="english">Open lessons</button></div>
+   <div class="card"><h3>Computer Science</h3><p>Algorithms, data, coding and digital systems.</p><button class="lesson-open" data-lesson="computing">Open lessons</button></div>
+   <div class="card"><h3>Biology</h3><p>Cells, ecosystems and living organisms.</p><button class="lesson-open" data-lesson="biology">Open lessons</button></div>
+  </div>
+ </div>
+
+ <div class="section" id="lessonArea">
+  <div class="eyebrow">Featured lesson</div>
+  <h2 id="lessonTitle">Economics: Scarcity and choice</h2>
+  <div class="card">
+   <p id="lessonIntro">Economics explores how people make choices when resources are limited. Scarcity means that resources are not unlimited, while wants can be greater than the resources available.</p>
+   <h3>Key terms</h3>
+   <ul id="lessonTerms">
+    <li><strong>Scarcity:</strong> Limited resources compared with people's wants.</li>
+    <li><strong>Choice:</strong> Selecting one option from alternatives.</li>
+    <li><strong>Opportunity cost:</strong> The next best alternative given up when a choice is made.</li>
+   </ul>
+   <h3>Example</h3>
+   <p id="lessonExample">If a student spends an afternoon studying rather than playing a sport, the opportunity cost is the next best alternative activity they give up.</p>
+   <div class="notice"><strong>Think about it:</strong> Why do individuals, businesses and governments all have to make choices?</div>
+   <button id="completeLesson">Mark lesson complete</button>
+   <button class="light" id="saveLesson">Save lesson</button>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Practice zone</h2>
+  <div class="card">
+   <p id="questionNumber">Question 1 of 3</p>
+   <h3 id="quizQuestion">What does scarcity mean in economics?</h3>
+   <div id="quizAnswers" class="grid">
+    <button class="light quiz-answer" data-answer="0">Resources are unlimited</button>
+    <button class="light quiz-answer" data-answer="1">Resources are limited compared with wants</button>
+    <button class="light quiz-answer" data-answer="2">Everyone has the same income</button>
+   </div>
+   <p id="quizFeedback" aria-live="polite"></p>
+   <button id="nextQuestion" class="gold" style="display:none">Next question</button>
+   <p class="small muted">Sample practice quiz. Your answers are for learning and do not represent a formal assessment.</p>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Assignments and projects</h2>
+  <div class="grid">
+   <div class="card"><h3>Written response</h3><p>Explain how opportunity cost affects a student's decisions. Write a short paragraph and identify one example.</p><textarea id="assignmentText" placeholder="Write your sample response here..."></textarea><button id="saveAssignment">Save response</button><p id="assignmentFeedback" class="small"></p></div>
+   <div class="card"><h3>Research activity</h3><p>Choose a business and describe how it uses resources to provide goods or services.</p><span class="tag">Independent activity</span></div>
+   <div class="card"><h3>Revision checklist</h3><p>Review key terms, read the lesson, attempt the quiz and explain an example in your own words.</p><label><input type="checkbox" class="revision-check" style="width:auto"> I reviewed the key terms</label><label><input type="checkbox" class="revision-check" style="width:auto"> I completed the practice quiz</label><label><input type="checkbox" class="revision-check" style="width:auto"> I tried the written activity</label></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Digital library</h2>
+  <div class="grid">
+   <div class="card"><h3>Study guides</h3><p>Topic summaries and key definitions.</p></div>
+   <div class="card"><h3>Revision notes</h3><p>Short notes to help organise independent study.</p></div>
+   <div class="card"><h3>Glossary</h3><p>Important subject vocabulary and explanations.</p></div>
+   <div class="card"><h3>Study planner</h3><p>Set a weekly goal and review your progress.</p><label for="studyGoal">My study goal</label><input id="studyGoal" placeholder="e.g. Study economics twice this week"><button id="saveGoal">Save goal</button><p id="goalFeedback" class="small"></p></div>
+  </div>
+ </div>
+ <div class="notice">Independent Learning Centre content is illustrative sample material. A live service would need verified teaching resources, qualified staff and appropriate safeguarding arrangements.</div>
+</section>
+
+
+<section id="teachers" class="page">
+ <div class="eyebrow">Learning support</div><h1>Meet the Teachers</h1>
+ <p>Example teacher profiles for the proposed LinkHub network. These are fictional demonstration profiles.</p>
+ <div class="grid">
+  <div class="card"><h3>Dr Elena García</h3><span class="tag">Economics</span><p>Example expertise: markets, economic development and public policy.</p><p class="small">Availability: Example office hours, Tuesday afternoons.</p><button class="teacher-contact" data-teacher="Dr Elena García">Contact teacher</button></div>
+  <div class="card"><h3>James Wilson</h3><span class="tag">Mathematics</span><p>Example expertise: algebra, statistics and problem-solving.</p><p class="small">Availability: Example office hours, Wednesday afternoons.</p><button class="teacher-contact" data-teacher="James Wilson">Contact teacher</button></div>
+  <div class="card"><h3>Lucía Martín</h3><span class="tag">Business</span><p>Example expertise: entrepreneurship, marketing and business planning.</p><p class="small">Availability: Example office hours, Thursday afternoons.</p><button class="teacher-contact" data-teacher="Lucía Martín">Contact teacher</button></div>
+  <div class="card"><h3>Amir Hassan</h3><span class="tag">Computer Science</span><p>Example expertise: programming, digital systems and algorithms.</p><p class="small">Availability: Example office hours, Friday afternoons.</p><button class="teacher-contact" data-teacher="Amir Hassan">Contact teacher</button></div>
+ </div>
+ <div class="notice">Teacher qualifications, experience and availability would need to be verified before a real service could operate.</div>
+</section>
+
+<section id="dashboard" class="page">
+ <div class="eyebrow">Your LinkHub space</div><h1>Student Dashboard</h1>
+ <p>Welcome to your example student dashboard.</p>
+ <div class="grid">
+  <div class="card"><h3>My programme</h3><p>Example: Introduction to Economics</p><span class="tag">Demo enrolment</span></div>
+  <div class="card"><h3>Learning progress</h3><p id="dashboardProgress">0 lessons completed</p></div>
+  <div class="card"><h3>My study goal</h3><p id="dashboardGoal">No goal saved yet.</p></div>
+ </div>
+ <div class="section"><h2>Quick links</h2><button data-page="learning">Continue learning</button> <button data-page="programme" class="light">Explore programmes</button></div>
+ <div class="card"><h3>Weekly timetable — example</h3>
+  <table style="width:100%;border-collapse:collapse;text-align:left">
+   <tr><th style="padding:9px;border-bottom:1px solid #ddd">Day</th><th style="padding:9px;border-bottom:1px solid #ddd">Activity</th><th style="padding:9px;border-bottom:1px solid #ddd">Time</th></tr>
+   <tr><td style="padding:9px">Monday</td><td>Economics</td><td>10:00–11:00</td></tr>
+   <tr><td style="padding:9px">Tuesday</td><td>Mathematics</td><td>11:00–12:00</td></tr>
+   <tr><td style="padding:9px">Wednesday</td><td>Independent study</td><td>14:00–15:00</td></tr>
+   <tr><td style="padding:9px">Thursday</td><td>Business</td><td>10:00–11:00</td></tr>
+   <tr><td style="padding:9px">Friday</td><td>Teacher support</td><td>12:00–13:00</td></tr>
+  </table>
+  <p class="small muted">Illustrative timetable only.</p>
+ </div>
+</section>
+
+<section id="support" class="page">
+ <div class="eyebrow">Reducing financial barriers</div><h1>Financial Support</h1>
+ <p>LinkHub proposes a financial support model to help eligible students meet approved study-related costs.</p>
+ <div class="hero" style="padding:35px">
+  <div class="eyebrow">Proposed programme funding</div>
+  <h1 style="font-size:48px">£5,000</h1>
+  <p>Total proposed support for the entire programme, not £5,000 per year.</p>
+ </div>
+ <div class="notice"><strong>Important:</strong> This is a proposed feature of the LinkHub enterprise concept. The funding is not currently available or guaranteed. A real scheme would require a confirmed funding source, eligibility rules and legal arrangements.</div>
+ <h2>Example eligible costs</h2>
+ <div class="grid">
+  <div class="card"><h3>🚆 Transport</h3><p>Travel to approved learning locations.</p></div>
+  <div class="card"><h3>📚 Books</h3><p>Required textbooks and study materials.</p></div>
+  <div class="card"><h3>💻 Equipment</h3><p>Approved equipment needed for learning.</p></div>
+  <div class="card"><h3>📝 Other study costs</h3><p>Other approved expenses connected to education.</p></div>
+ </div>
+ <div class="section"><h2>Illustrative funding breakdown</h2>
+  <div class="card">
+   <p>Example allocation only — actual amounts would depend on approved needs.</p>
+   <p>Transport: £1,200</p><div style="background:#eee;border-radius:10px;height:10px"><div style="width:24%;background:#c49a45;height:10px;border-radius:10px"></div></div>
+   <p>Books and materials: £800</p><div style="background:#eee;border-radius:10px;height:10px"><div style="width:16%;background:#c49a45;height:10px;border-radius:10px"></div></div>
+   <p>Equipment: £1,500</p><div style="background:#eee;border-radius:10px;height:10px"><div style="width:30%;background:#c49a45;height:10px;border-radius:10px"></div></div>
+   <p>Other approved study costs: £1,500</p><div style="background:#eee;border-radius:10px;height:10px"><div style="width:30%;background:#c49a45;height:10px;border-radius:10px"></div></div>
+   <hr><strong>Total: £5,000</strong>
+  </div>
+ </div>
+ <div class="section"><h2>Example support application</h2>
+  <div class="card">
+   <label for="supportName">Student name</label><input id="supportName" placeholder="Enter a sample name">
+   <label for="supportReason">What study costs would you need help with?</label><textarea id="supportReason" placeholder="Describe the types of study costs..."></textarea>
+   <button id="supportSubmit">Submit example application</button><p id="supportFeedback" aria-live="polite"></p>
+   <p class="small muted">Prototype demonstration only. This does not submit a real application or collect information.</p>
+  </div>
+ </div>
+</section>
+
+<section id="award" class="page">
+ <div class="eyebrow">Recognising achievement</div><h1>Final Award</h1>
+ <p>Students who complete the proposed LinkHub pathway could receive a certificate recognising their learning and achievement.</p>
+ <div class="card" style="text-align:center;padding:45px;border:5px double #c49a45">
+  <div class="eyebrow">LinkHub Learning Network</div>
+  <h2 style="font-size:34px">Certificate of Achievement</h2>
+  <div class="goldline" style="margin:18px auto"></div>
+  <p>This sample certificate recognises the successful completion of a LinkHub learning pathway.</p>
+  <h3>[Student Name]</h3>
+  <p>Programme: [Example Programme]</p>
+  <p>Date: [Example Date]</p>
+  <span class="tag">Illustrative certificate design</span>
+ </div>
+ <div class="notice"><strong>Recognition and accreditation:</strong> A LinkHub certificate would be an award issued by LinkHub. It must not be presented as an accredited university degree or an officially recognised school qualification unless the appropriate Spanish authorities have approved the programme and its awarding arrangements.</div>
+ <h2>Possible completion requirements</h2>
+ <div class="grid">
+  <div class="card"><h3>Coursework</h3><p>Complete required learning activities and assignments.</p></div>
+  <div class="card"><h3>Assessment</h3><p>Demonstrate understanding through suitable assessments.</p></div>
+  <div class="card"><h3>Final project</h3><p>Complete a project showing the skills developed.</p></div>
+ </div>
+</section>
+
+<section id="about" class="page">
+ <div class="eyebrow">Why LinkHub exists</div><h1>About LinkHub</h1>
+ <h2>Our purpose</h2>
+ <p>LinkHub is an enterprise concept built around one central question: <strong>How might we use enterprise to remove barriers to opportunity?</strong></p>
+ <p>It proposes a network of learning hubs and online resources to make education more accessible to students who may face financial or geographical barriers.</p>
+ <div class="section"><h2>The economic case</h2>
+  <div class="grid">
+   <div class="card"><h3>Human capital</h3><p>Education can develop people's knowledge, skills and abilities, improving the quality of the workforce.</p></div>
+   <div class="card"><h3>Social mobility</h3><p>Reducing barriers can help people access opportunities that might otherwise be out of reach.</p></div>
+   <div class="card"><h3>Productivity</h3><p>A more skilled workforce can contribute to greater efficiency and economic output.</p></div>
+   <div class="card"><h3>Equality of opportunity</h3><p>Support can help reduce the impact of financial background on access to education.</p></div>
+  </div>
+ </div>
+ <h2>Our values</h2>
+ <p>Accessibility · Opportunity · Learning · Inclusion · Development · Community</p>
+</section>
+
+<section id="contact" class="page">
+ <div class="eyebrow">Get in touch</div><h1>Contact LinkHub</h1>
+ <p>This demonstration form shows how students, teachers and potential learning hubs could contact the organisation.</p>
+ <div class="card">
+  <label for="contactName">Name</label><input id="contactName" placeholder="Your name">
+  <label for="contactEmail">Email</label><input id="contactEmail" type="email" placeholder="Your email address">
+  <label for="contactType">Enquiry type</label><select id="contactType"><option>Student enquiry</option><option>Teacher enquiry</option><option>Learning hub enquiry</option><option>General question</option></select>
+  <label for="contactMessage">Message</label><textarea id="contactMessage" placeholder="How can we help?"></textarea>
+  <button id="contactSubmit">Send example enquiry</button><p id="contactFeedback" aria-live="polite"></p>
+  <p class="small muted">Prototype only: this form does not send or store messages externally.</p>
+ </div>
+ <div class="section"><h2>Frequently asked questions</h2>
+  <div class="card"><h3>Is LinkHub currently operating?</h3><p>No. This website is a demonstration of a proposed enterprise concept.</p></div>
+  <div class="card"><h3>Is the £5,000 support guaranteed?</h3><p>No. It is a proposed total support amount for the whole programme, subject to funding and approval.</p></div>
+  <div class="card"><h3>Is the final award a university degree?</h3><p>Not automatically. Accreditation and formal recognition would need to be secured separately.</p></div>
+ </div>
+</section>
+
+</main>
+<footer>
+ <strong>Link<span>Hub</span></strong>
+ <p>Your background shouldn't determine your future.</p>
+ <p class="small">Connecting people to opportunity · Educational enterprise prototype</p>
+ <p class="small">Illustrative concept. Not an operating education provider.</p>
+</footer>
+
+<script>
+(function(){
+"use strict";
+const $ = id => document.getElementById(id);
+const read = (key, fallback) => {
+ try { const value=localStorage.getItem("linkhub_"+key); return value===null?fallback:JSON.parse(value); }
+ catch(e){ return fallback; }
+};
+const save = (key,value) => {
+ try { localStorage.setItem("linkhub_"+key,JSON.stringify(value)); }
+ catch(e){ console.warn("Browser storage unavailable."); }
+};
+let completed=read("completed",[]);
+let savedLessons=read("saved",[]);
+let quizAttempts=read("quizAttempts",0);
+let currentLesson="economics";
+let questionIndex=0;
+let quizScore=0;
+let answered=false;
+
+const lessons={
+ economics:{
+  title:"Economics: Scarcity and choice",
+  intro:"Economics explores how people make choices when resources are limited. Scarcity means that resources are not unlimited, while wants can be greater than the resources available.",
+  terms:["Scarcity: Limited resources compared with people's wants.","Choice: Selecting one option from alternatives.","Opportunity cost: The next best alternative given up when a choice is made."],
+  example:"If a student spends an afternoon studying rather than playing a sport, the opportunity cost is the next best alternative activity they give up."
+ },
+ business:{
+  title:"Business: What is enterprise?",
+  intro:"Enterprise involves identifying opportunities, organising resources and taking considered steps to create value. Businesses provide goods or services to meet customer needs and wants.",
+  terms:["Entrepreneur: A person who organises a business idea and takes business risks.","Revenue: Money received from sales.","Profit: What remains when costs are subtracted from revenue."],
+  example:"A student who notices demand for affordable revision guides could develop a small business idea to meet that need."
+ },
+ maths:{
+  title:"Mathematics: Percentages",
+  intro:"A percentage is a number expressed as a fraction of 100. Percentages help us compare quantities, understand discounts and interpret data.",
+  terms:["Percentage: A quantity expressed out of 100.","Increase: A rise in an amount.","Decrease: A fall in an amount."],
+  example:"If a book costs £20 and has a 10% discount, the discount is £2 and the new price is £18."
+ },
+ english:{
+  title:"English: Clear communication",
+  intro:"Clear communication means expressing ideas in a way that an audience can understand. Good writing uses structure, suitable vocabulary and evidence.",
+  terms:["Audience: The person or group a message is intended for.","Purpose: The reason for communicating.","Evidence: Information used to support an idea."],
+  example:"A persuasive paragraph can introduce a point, explain it, support it with evidence and finish with a clear conclusion."
+ },
+ computing:{
+  title:"Computer Science: Algorithms",
+  intro:"An algorithm is a sequence of instructions designed to solve a problem or complete a task. Algorithms can be represented in plain language or flowcharts.",
+  terms:["Algorithm: A sequence of steps to solve a problem.","Input: Information provided to a system.","Output: The result produced by a system."],
+  example:"A recipe is like an algorithm: it gives an ordered set of instructions to produce a result."
+ },
+ biology:{
+  title:"Biology: Cells",
+  intro:"Cells are the basic structural units of living organisms. Different cell types have specialised structures that help them perform particular functions.",
+  terms:["Cell: The basic unit of life.","Nucleus: A structure containing genetic material in many cells.","Membrane: A boundary controlling movement into and out of a cell."],
+  example:"Root hair cells have a shape that helps them absorb water and mineral ions from the soil."
+ }
+};
+
+const questions=[
+ {q:"What does scarcity mean in economics?",a:["Resources are unlimited","Resources are limited compared with wants","Everyone has the same income"],correct:1,why:"Scarcity exists because resources are limited while wants can be unlimited."},
+ {q:"What is opportunity cost?",a:["The price of every option added together","The next best alternative given up","The amount of money saved"],correct:1,why:"Opportunity cost is the next best alternative that is sacrificed when making a choice."},
+ {q:"Which is an example of a limited resource?",a:["Time in a day","Unlimited wants","Every possible choice"],correct:0,why:"Time is limited, so people must decide how to use it."}
+];
+
+function showPage(id){
+ const target=$(id);
+ if(!target || !target.classList.contains("page")) return;
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ target.classList.add("active");
+ document.querySelectorAll("#navigation button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+ window.scrollTo({top:0,behavior:"smooth"});
+ updateStats();
+}
+document.addEventListener("click",e=>{
+ const pageButton=e.target.closest("[data-page]");
+ if(pageButton){showPage(pageButton.dataset.page);return;}
+});
+document.querySelectorAll(".lesson-open").forEach(button=>{
+ button.addEventListener("click",()=>loadLesson(button.dataset.lesson));
+});
+
+function updateStats(){
+ if($("lessonCount")) $("lessonCount").textContent=completed.length;
+ if($("quizCount")) $("quizCount").textContent=quizAttempts;
+ if($("savedCount")) $("savedCount").textContent=savedLessons.length;
+ if($("dashboardProgress")) $("dashboardProgress").textContent=completed.length+" lessons completed";
+ if($("dashboardGoal")) $("dashboardGoal").textContent=read("goal","No goal saved yet.");
+}
+function loadLesson(key){
+ const lesson=lessons[key];
+ if(!lesson)return;
+ currentLesson=key;
+ $("lessonTitle").textContent=lesson.title;
+ $("lessonIntro").textContent=lesson.intro;
+ $("lessonTerms").innerHTML="";
+ lesson.terms.forEach(term=>{
+  const li=document.createElement("li");li.textContent=term;$("lessonTerms").appendChild(li);
+ });
+ $("lessonExample").textContent=lesson.example;
+ $("completeLesson").textContent=completed.includes(key)?"Lesson completed ✓":"Mark lesson complete";
+ $("saveLesson").textContent=savedLessons.includes(key)?"Saved ✓":"Save lesson";
+ $("lessonArea").scrollIntoView({behavior:"smooth",block:"start"});
+}
+$("completeLesson").addEventListener("click",()=>{
+ if(!completed.includes(currentLesson)){completed.push(currentLesson);save("completed",completed);}
+ $("completeLesson").textContent="Lesson completed ✓";
+ updateStats();
+});
+$("saveLesson").addEventListener("click",()=>{
+ if(!savedLessons.includes(currentLesson)){savedLessons.push(currentLesson);save("saved",savedLessons);}
+ $("saveLesson").textContent="Saved ✓";updateStats();
+});
+
+function showQuestion(){
+ const q=questions[questionIndex];
+ $("questionNumber").textContent="Question "+(questionIndex+1)+" of "+questions.length;
+ $("quizQuestion").textContent=q.q;
+ $("quizAnswers").innerHTML="";
+ q.a.forEach((answer,index)=>{
+  const button=document.createElement("button");
+  button.className="light quiz-answer";
+  button.textContent=answer;
+  button.addEventListener("click",()=>answerQuestion(index));
+  $("quizAnswers").appendChild(button);
+ });
+ $("quizFeedback").textContent="";
+ $("nextQuestion").style.display="none";
+ answered=false;
+}
+function answerQuestion(index){
+ if(answered)return;
+ answered=true;
+ const q=questions[questionIndex];
+ if(index===q.correct){quizScore++;$("quizFeedback").textContent="Correct! "+q.why;}
+ else $("quizFeedback").textContent="Not quite. "+q.why;
+ $("quizFeedback").style.color=index===q.correct?"#34745b":"#9b4b36";
+ document.querySelectorAll(".quiz-answer").forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.style.border="2px solid #34745b";});
+ $("nextQuestion").style.display="inline-block";
+}
+$("nextQuestion").addEventListener("click",()=>{
+ questionIndex++;
+ if(questionIndex<questions.length){showQuestion();}
+ else{
+  quizAttempts++;save("quizAttempts",quizAttempts);
+  $("questionNumber").textContent="Quiz complete";
+  $("quizQuestion").textContent="Your score: "+quizScore+" out of "+questions.length;
+  $("quizAnswers").innerHTML="";
+  $("quizFeedback").textContent="Well done for practising. You can try the quiz again.";
+  $("nextQuestion").textContent="Try again";
+  $("nextQuestion").style.display="inline-block";
+  $("nextQuestion").onclick=()=>{
+   questionIndex=0;quizScore=0;$("nextQuestion").textContent="Next question";
+   $("nextQuestion").onclick=null;showQuestion();
+  };
+  updateStats();
+ }
+});
+showQuestion();
+
+$("saveAssignment").addEventListener("click",()=>{
+ const value=$("assignmentText").value.trim();
+ if(!value){$("assignmentFeedback").textContent="Write a response before saving.";return;}
+ save("assignment",value);
+ $("assignmentFeedback").textContent="Your sample response has been saved in this browser.";
+});
+$("saveGoal").addEventListener("click",()=>{
+ const value=$("studyGoal").value.trim();
+ if(!value){$("goalFeedback").textContent="Enter a study goal first.";return;}
+ save("goal",value);
+ $("goalFeedback").textContent="Study goal saved.";
+ updateStats();
+});
+$("hubSearch").addEventListener("input",filterHubs);
+$("hubSubject").addEventListener("change",filterHubs);
+function filterHubs(){
+ const city=$("hubSearch").value.toLowerCase().trim();
+ const subject=$("hubSubject").value.toLowerCase();
+ let count=0;
+ document.querySelectorAll(".hub").forEach(card=>{
+  const matchCity=card.dataset.city.toLowerCase().includes(city);
+  const matchSubject=!subject||card.dataset.subject.toLowerCase().includes(subject);
+  card.style.display=matchCity&&matchSubject?"block":"none";
+  if(matchCity&&matchSubject)count++;
+ });
+ $("hubEmpty").style.display=count?"none":"block";
+}
+
+document.querySelectorAll(".teacher-contact").forEach(button=>{
+ button.addEventListener("click",()=>{
+  showPage("contact");
+  $("contactType").value="Teacher enquiry";
+  $("contactMessage").value="I would like to enquire about contacting "+button.dataset.teacher+".";
+ });
+});
+$("supportSubmit").addEventListener("click",()=>{
+ const name=$("supportName").value.trim();
+ const reason=$("supportReason").value.trim();
+ if(!name||!reason){$("supportFeedback").textContent="Please complete both fields for this demonstration.";return;}
+ $("supportFeedback").textContent="Example application completed for "+name+". No real application has been sent.";
+});
+$("contactSubmit").addEventListener("click",()=>{
+ const name=$("contactName").value.trim();
+ const email=$("contactEmail").value.trim();
+ const message=$("contactMessage").value.trim();
+ if(!name||!email||!message){$("contactFeedback").textContent="Please fill in your name, email and message.";return;}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("contactFeedback").textContent="Please enter a valid email address.";return;}
+ $("contactFeedback").textContent="Thank you, "+name+". Your example enquiry has been recorded on this page only. Nothing was sent externally.";
+});
+updateStats();
+})();
+</script>
+<script id="linkhub-upgrade-2026">
+(function(){
+"use strict";
+
+/* REAL ACADEMICS: featured profiles, not LinkHub employees */
+const teacherSection = document.getElementById("teachers");
+
+if (teacherSection) {
+ const grid = teacherSection.querySelector(".grid");
+ if (grid) {
+  grid.innerHTML = `
+   <div class="card">
+    <h3>Javier Andrés</h3>
+    <span class="tag">Economics</span>
+    <p>Professor of Economics at the University of Valencia. His research includes economic growth, labour markets and macroeconomic policy.</p>
+    <a href="https://www.uv.es/uvweb/departamento-analisis-economico/es/personal-/profesorado-personal-investigador/personal-docente-investigador-1285854460682.html" target="_blank" rel="noopener">View University of Valencia profile ↗</a>
+   </div>
+   <div class="card">
+    <h3>Gemma Berenguer</h3>
+    <span class="tag">Business and Operations Research</span>
+    <p>Professor of Business Organization at Universidad Carlos III de Madrid. Her academic background includes a PhD in Operations Research from UC Berkeley.</p>
+    <a href="https://business.uc3m.es/en/mba/faculty/" target="_blank" rel="noopener">View UC3M faculty profile ↗</a>
+   </div>
+   <div class="card">
+    <h3>Julio Cerviño</h3>
+    <span class="tag">Marketing</span>
+    <p>Professor of Marketing at Universidad Carlos III de Madrid, with a doctorate in Economic and Business Sciences.</p>
+    <a href="https://business.uc3m.es/en/mba/faculty/" target="_blank" rel="noopener">View UC3M faculty profile ↗</a>
+   </div>
+   <div class="card">
+    <h3>Juan Santaló</h3>
+    <span class="tag">Strategic Management</span>
+    <p>Full Professor of Strategic Management and Vice-Rector of Faculty and Research at IE University.</p>
+    <a href="https://www.ie.edu/university/about/faculty/juan-santalo/" target="_blank" rel="noopener">View IE University profile ↗</a>
+   </div>
+  `;
+ }
+ const note = document.createElement("div");
+ note.className = "notice";
+ note.innerHTML = "<strong>Important:</strong> These are real academics featured for educational inspiration. They are not LinkHub employees, tutors or confirmed partners. Their names and university affiliations are included for information only.";
+ teacherSection.appendChild(note);
+}
+
+/* INDEPENDENT LEARNING: dedicated quiz centre */
+const learning = document.getElementById("learning");
+
+if (learning && !document.getElementById("quizCentre")) {
+ const section = document.createElement("div");
+ section.className = "section";
+ section.id = "quizCentre";
+
+ section.innerHTML = `
+  <div class="eyebrow">Test your knowledge</div>
+  <h2>Independent Learning Quiz Centre</h2>
+  <p>Choose a subject, answer the questions and see your score. You can retry quizzes to improve your understanding.</p>
+
+  <div class="card">
+   <label for="quizSubject">Choose your subject</label>
+   <select id="quizSubject">
+    <option value="economics">Economics</option>
+    <option value="business">Business Studies</option>
+    <option value="maths">Mathematics</option>
+    <option value="english">English</option>
+    <option value="computing">Computer Science</option>
+   </select>
+
+   <label for="quizDifficulty">Choose difficulty</label>
+   <select id="quizDifficulty">
+    <option value="beginner">Beginner</option>
+    <option value="intermediate">Intermediate</option>
+   </select>
+
+   <button id="quizStart" class="gold" style="margin-top:15px">Start quiz</button>
+  </div>
+
+  <div id="quizGame" class="card" style="display:none;margin-top:18px">
+   <div class="eyebrow" id="quizSubjectTitle">Economics</div>
+   <p id="quizProgress" class="small muted">Question 1</p>
+   <div style="background:#eee;height:9px;border-radius:10px;overflow:hidden;margin:12px 0">
+    <div id="quizProgressBar" style="height:9px;width:0%;background:#c49a45"></div>
+   </div>
+   <h3 id="quizPrompt"></h3>
+   <div id="quizChoices" class="grid"></div>
+   <div id="quizExplanation" class="notice" style="display:none" aria-live="polite"></div>
+   <button id="quizNext" class="gold" style="display:none">Next question</button>
+  </div>
+
+  <div id="quizResult" class="card" style="display:none;margin-top:18px">
+   <div class="eyebrow">Quiz completed</div>
+   <h2 id="quizFinalScore">Your score</h2>
+   <p id="quizFinalMessage"></p>
+   <button id="quizRetry">Try again</button>
+   <button id="quizChooseAnother" class="light">Choose another subject</button>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+   <h3>Your quiz history</h3>
+   <p id="quizHistory">Complete a quiz to start building your history.</p>
+   <button id="quizClearHistory" class="light">Clear quiz history</button>
+  </div>
+ `;
+ const lessonArea = document.getElementById("lessonArea");
+ if (lessonArea) lessonArea.after(section);
+ else learning.appendChild(section);
+}
+
+/* QUIZ QUESTIONS */
+const quizData = {
+ economics: {
+  beginner: [
+   {q:"What is scarcity?",o:["Unlimited resources","Limited resources compared with wants","A type of business","A government tax"],a:1,e:"Scarcity occurs because resources are limited while human wants can exceed what is available."},
+   {q:"What is opportunity cost?",o:["The next best alternative given up","The total money earned","The price of every product","A business's profit"],a:0,e:"Opportunity cost is the next best alternative sacrificed when a decision is made."},
+   {q:"Which is an example of a factor of production?",o:["A television programme","Land","A shopping receipt","A discount code"],a:1,e:"Land is a factor of production, alongside labour, capital and enterprise."}
+  ],
+  intermediate: [
+   {q:"If demand increases while supply stays the same, what normally happens to equilibrium price?",o:["It falls","It stays fixed in every case","It rises","It becomes zero"],a:2,e:"An increase in demand normally raises equilibrium price when supply is unchanged."},
+   {q:"What is inflation?",o:["A general rise in prices over time","A fall in employment only","An increase in exports only","A reduction in all wages"],a:0,e:"Inflation is a sustained increase in the general price level."},
+   {q:"What does a market equilibrium represent?",o:["A situation where quantity demanded equals quantity supplied","A situation with no consumers","A government spending target","A business making no profit"],a:0,e:"At equilibrium, the quantity consumers want to buy equals the quantity producers want to sell."}
+  ]
+ },
+ business: {
+  beginner: [
+   {q:"What is an entrepreneur?",o:["Someone who starts or organises a business","A person who only buys products","A type of customer","A government department"],a:0,e:"An entrepreneur identifies an opportunity and organises resources to develop a business."},
+   {q:"What is revenue?",o:["Money received from sales","All business costs","The number of employees","A business loan"],a:0,e:"Revenue is the income a business receives from selling goods or services."},
+   {q:"What is a target market?",o:["The group of customers a business aims to reach","A business's office building","A list of suppliers","The company's tax bill"],a:0,e:"A target market is the specific customer group a business wants to serve."}
+  ],
+  intermediate: [
+   {q:"A business has revenue of £900 and costs of £650. What is its profit?",o:["£250","£1,550","£650","£350"],a:0,e:"Profit = revenue minus costs: £900 − £650 = £250."},
+   {q:"What is market research mainly used for?",o:["Understanding customers and competitors","Guaranteeing every sale","Removing all business costs","Avoiding customer feedback"],a:0,e:"Market research helps a business understand demand, customers and competitors."},
+   {q:"What does a unique selling point (USP) describe?",o:["A feature that distinguishes a product from competitors","The total number of workers","The business's annual tax","The price of every product"],a:0,e:"A USP is a distinctive feature or benefit that helps a product stand out."}
+  ]
+ },
+ maths: {
+  beginner: [
+   {q:"What is 25% of 80?",o:["10","20","25","40"],a:1,e:"25% is one quarter. One quarter of 80 is 20."},
+   {q:"Solve: 7 + 8 × 2",o:["30","23","22","15"],a:1,e:"Multiplication comes before addition: 8 × 2 = 16, then 16 + 7 = 23."},
+   {q:"What is the decimal equivalent of 1/2?",o:["0.2","0.25","0.5","2.0"],a:2,e:"One divided by two equals 0.5."}
+  ],
+  intermediate: [
+   {q:"Solve: 3x = 24",o:["6","8","12","21"],a:1,e:"Divide both sides by 3: x = 24 ÷ 3 = 8."},
+   {q:"A £60 item is reduced by 15%. What is the new price?",o:["£45","£51","£54","£55"],a:1,e:"15% of £60 is £9. £60 − £9 = £51."},
+   {q:"What is the mean of 4, 6, 8 and 10?",o:["6","7","8","9"],a:1,e:"Add the values to get 28, then divide by 4. The mean is 7."}
+  ]
+ },
+ english: {
+  beginner: [
+   {q:"Which word is an adjective?",o:["Quickly","Beautiful","Run","Happiness"],a:1,e:"Beautiful is an adjective because it describes a noun."},
+   {q:"What is a synonym?",o:["A word with a similar meaning","A word with the opposite meaning","A punctuation mark","A paragraph"],a:0,e:"A synonym is a word with the same or a similar meaning."},
+   {q:"What is the purpose of a topic sentence?",o:["Introduce the main idea of a paragraph","List every reference","End the whole essay","Correct spelling"],a:0,e:"A topic sentence introduces the central point of a paragraph."}
+  ],
+  intermediate: [
+   {q:"Which sentence uses a semicolon correctly?",o:["I was tired; I went to bed early.","I; was tired I went to bed.","I was; tired; I went to bed.","I was tired I; went to bed."],a:0,e:"A semicolon can join two closely related independent clauses."},
+   {q:"What is a persuasive technique?",o:["Using evidence to support an argument","Removing the introduction","Repeating unrelated words","Avoiding a clear viewpoint"],a:0,e:"Evidence can strengthen a persuasive argument by supporting its claims."},
+   {q:"What is the main purpose of a conclusion?",o:["To summarise the argument and provide closure","To introduce an unrelated topic","To list new characters","To replace the main body"],a:0,e:"A conclusion brings the writing together and gives the reader a sense of closure."}
+  ]
+ },
+ computing: {
+  beginner: [
+   {q:"What is an algorithm?",o:["A sequence of steps to solve a problem","A computer screen","A type of keyboard","A computer virus"],a:0,e:"An algorithm is an ordered set of instructions for completing a task."},
+   {q:"What is an example of an input device?",o:["Monitor","Printer","Keyboard","Speaker"],a:2,e:"A keyboard sends data into a computer, so it is an input device."},
+   {q:"What does CPU stand for?",o:["Central Processing Unit","Computer Personal Utility","Central Program Upload","Control Power User"],a:0,e:"CPU stands for Central Processing Unit."}
+  ],
+  intermediate: [
+   {q:"Which is a valid reason to use a loop in a program?",o:["To repeat instructions","To physically cool a computer","To increase screen brightness","To delete the operating system"],a:0,e:"Loops repeat a set of instructions, often while a condition is met."},
+   {q:"What is a variable used for?",o:["Storing data that can change","Displaying a printed page","Connecting a monitor cable","Cleaning a computer"],a:0,e:"A variable is a named storage location whose value can change during a program."},
+   {q:"What is debugging?",o:["Finding and fixing errors in a program","Designing a computer case","Increasing internet speed","Installing a printer"],a:0,e:"Debugging is the process of identifying and correcting errors in software."}
+  ]
+ }
+};
+
+let activeQuestions=[];
+let activeIndex=0;
+let activeScore=0;
+let hasAnswered=false;
+
+const get = id => document.getElementById(id);
+const historyKey = "linkhub_quiz_history_v2";
+
+function getHistory(){
+ try{return JSON.parse(localStorage.getItem(historyKey)||"[]");}
+ catch(e){return [];}
+}
+function saveHistory(items){
+ try{localStorage.setItem(historyKey,JSON.stringify(items));}
+ catch(e){}
+}
+function updateHistory(){
+ const history=getHistory();
+ const area=get("quizHistory");
+ if(!area)return;
+ if(!history.length){
+  area.textContent="Complete a quiz to start building your history.";
+  return;
+ }
+ area.innerHTML=history.slice(-6).reverse().map(item=>
+  "<p><strong>"+item.subject+"</strong> — "+item.score+"/"+item.total+" ("+item.date+")</p>"
+ ).join("");
+}
+
+function startQuiz(){
+ const subject=get("quizSubject").value;
+ const difficulty=get("quizDifficulty").value;
+ activeQuestions=quizData[subject][difficulty];
+ activeIndex=0;
+ activeScore=0;
+ hasAnswered=false;
+ get("quizGame").style.display="block";
+ get("quizResult").style.display="none";
+ get("quizSubjectTitle").textContent=subject.charAt(0).toUpperCase()+subject.slice(1)+" · "+difficulty;
+ renderQuestion();
+ get("quizGame").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function renderQuestion(){
+ const q=activeQuestions[activeIndex];
+ hasAnswered=false;
+ get("quizProgress").textContent="Question "+(activeIndex+1)+" of "+activeQuestions.length;
+ get("quizProgressBar").style.width=(activeIndex/activeQuestions.length*100)+"%";
+ get("quizPrompt").textContent=q.q;
+ get("quizExplanation").style.display="none";
+ get("quizNext").style.display="none";
+ get("quizChoices").innerHTML="";
+
+ q.o.forEach((option,index)=>{
+  const button=document.createElement("button");
+  button.className="light";
+  button.textContent=option;
+  button.addEventListener("click",()=>chooseAnswer(index,button));
+  get("quizChoices").appendChild(button);
+ });
+}
+
+function chooseAnswer(index,button){
+ if(hasAnswered)return;
+ hasAnswered=true;
+ const q=activeQuestions[activeIndex];
+ const buttons=get("quizChoices").querySelectorAll("button");
+ buttons.forEach(b=>b.disabled=true);
+
+ if(index===q.a){
+  activeScore++;
+  button.style.border="2px solid #34745b";
+  get("quizExplanation").innerHTML="<strong>Correct!</strong> "+q.e;
+ }else{
+  button.style.border="2px solid #b65b48";
+  buttons[q.a].style.border="2px solid #34745b";
+  get("quizExplanation").innerHTML="<strong>Not quite.</strong> "+q.e;
+ }
+ get("quizExplanation").style.display="block";
+ get("quizNext").textContent=activeIndex===activeQuestions.length-1?"See my results":"Next question";
+ get("quizNext").style.display="inline-block";
+}
+
+function finishQuiz(){
+ const subject=get("quizSubject").value;
+ const difficulty=get("quizDifficulty").value;
+ const total=activeQuestions.length;
+ const percentage=Math.round(activeScore/total*100);
+ get("quizGame").style.display="none";
+ get("quizResult").style.display="block";
+ get("quizFinalScore").textContent=activeScore+" / "+total+" correct — "+percentage+"%";
+
+ let message="Good effort. Review the explanations and try again to build your understanding.";
+ if(percentage===100)message="Excellent work! You answered every question correctly.";
+ else if(percentage>=70)message="Great result! You have a strong understanding of this topic.";
+ else if(percentage>=40)message="Good progress. Review the topics you found difficult and have another go.";
+ get("quizFinalMessage").textContent=message;
+
+ const history=getHistory();
+ history.push({
+  subject:subject.charAt(0).toUpperCase()+subject.slice(1)+" ("+difficulty+")",
+  score:activeScore,
+  total:total,
+  date:new Date().toLocaleDateString()
+ });
+ saveHistory(history.slice(-20));
+ updateHistory();
+ get("quizResult").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+get("quizStart").addEventListener("click",startQuiz);
+get("quizNext").addEventListener("click",()=>{
+ if(!hasAnswered)return;
+ if(activeIndex<activeQuestions.length-1){
+  activeIndex++;
+  renderQuestion();
+ }else finishQuiz();
+});
+get("quizRetry").addEventListener("click",startQuiz);
+get("quizChooseAnother").addEventListener("click",()=>{
+ get("quizResult").style.display="none";
+ get("quizGame").style.display="none";
+ get("quizSubject").focus();
+});
+get("quizClearHistory").addEventListener("click",()=>{
+ if(confirm("Clear your saved quiz history on this browser?")){
+  saveHistory([]);
+  updateHistory();
+ }
+});
+updateHistory();
+
+/* ACCESSIBILITY: simple text-size controls */
+if(!document.getElementById("accessibilityTools")){
+ const tools=document.createElement("div");
+ tools.id="accessibilityTools";
+ tools.style="position:fixed;bottom:15px;right:15px;z-index:30;background:white;border:1px solid #ddd;border-radius:9px;padding:8px;box-shadow:0 3px 12px #0002";
+ tools.innerHTML='<span class="small" style="font-weight:bold">Text size </span><button id="textSmaller" class="light" style="padding:6px 10px">A−</button> <button id="textLarger" class="light" style="padding:6px 10px">A+</button>';
+ document.body.appendChild(tools);
+ let fontSize=16;
+ get("textLarger").addEventListener("click",()=>{
+  fontSize=Math.min(22,fontSize+1);
+  document.body.style.fontSize=fontSize+"px";
+ });
+ get("textSmaller").addEventListener("click",()=>{
+  fontSize=Math.max(13,fontSize-1);
+  document.body.style.fontSize=fontSize+"px";
+ });
+}
+
+})();
+</script>
+<style id="linkhub-opportunity-upgrade">
+.lh-upgrade{margin:24px 0;padding:24px;border:1px solid #d9c99f;border-radius:14px;background:#fbf8ef;color:#172b49}
+.lh-upgrade h2,.lh-upgrade h3{color:#172b49}
+.lh-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}
+.lh-card{background:white;border:1px solid #e4dfd2;border-radius:12px;padding:17px}
+.lh-card p{line-height:1.55}
+.lh-btn{background:#172b49;color:white;border:0;border-radius:7px;padding:10px 15px;cursor:pointer;margin:5px 5px 5px 0}
+.lh-btn.gold{background:#a77c2d}
+.lh-resource{display:block;width:100%;text-align:left;background:white;border:1px solid #ded7c8;border-radius:9px;padding:13px;margin:8px 0;cursor:pointer;color:#172b49}
+.lh-resource:hover,.lh-btn:hover{opacity:.85}
+.lh-modal{position:fixed;inset:0;background:#0009;z-index:99999;display:none;align-items:center;justify-content:center;padding:18px}
+.lh-modal-box{background:white;color:#172b49;border-radius:14px;padding:24px;max-width:650px;width:100%;max-height:85vh;overflow:auto}
+.lh-modal-box h2{color:#172b49}
+.lh-muted{color:#666;font-size:.92em}
+.lh-progress{height:9px;background:#e8e3d8;border-radius:8px;overflow:hidden}
+.lh-progress span{display:block;height:100%;background:#b18a43;width:0}
+.lh-upgrade input,.lh-upgrade textarea,.lh-upgrade select{width:100%;padding:10px;border:1px solid #ccc;border-radius:7px;margin:6px 0 12px;box-sizing:border-box}
+</style>
+<script id="linkhub-opportunity-upgrade">
+(function(){
+ if(window.linkhubOpportunityUpgrade)return;
+ window.linkhubOpportunityUpgrade=true;
+
+ function findSection(words){
+  const headings=[...document.querySelectorAll('h1,h2,h3,h4')];
+  const h=headings.find(x=>words.some(w=>x.textContent.toLowerCase().includes(w)));
+  return h ? (h.closest('section')||h.closest('.page')||h.parentElement.parentElement||h.parentElement) : null;
+ }
+ function panel(title,content){
+  const d=document.createElement('section');
+  d.className='lh-upgrade';
+  d.innerHTML='<h2>'+title+'</h2>'+content;
+  return d;
+ }
+ function addTo(target,title,content){
+  if(!target||target.querySelector('[data-lh="'+title+'"]'))return;
+  const p=panel(title,content);
+  p.dataset.lh=title;
+  target.appendChild(p);
+ }
+
+ // Correct the earlier funding explanation wherever it appears.
+ document.querySelectorAll('p,li,small,span,div').forEach(el=>{
+  if(el.children.length===0){
+   const t=el.textContent.toLowerCase();
+   if(t.includes('£5,000') && (t.includes('transport')||t.includes('books')||t.includes('materials')||t.includes('government provides'))){
+    el.textContent='LinkHub does not provide this money as study-cost funding. Eligible students may receive a £5,000 Commitment Reward after completing their programme and meeting the published assessment criteria.';
+   }
+  }
+ });
+
+ const reward=`
+ <p><strong>£5,000 Commitment Reward</strong></p>
+ <p>This is a one-off reward recognising a student's dedication throughout their LinkHub programme. It is not a yearly payment or a grant for books, transport or equipment.</p>
+ <div class="lh-cards">
+  <div class="lh-card"><h3>1. Commit</h3><p>Take part in a LinkHub programme lasting 2–5 years, depending on the course and level.</p></div>
+  <div class="lh-card"><h3>2. Develop</h3><p>Build subject knowledge, practical skills and a portfolio of completed work.</p></div>
+  <div class="lh-card"><h3>3. Be assessed</h3><p>A teacher reviews progress, commitment, skills and readiness to take the next step towards employment.</p></div>
+  <div class="lh-card"><h3>4. Receive recognition</h3><p>Students who meet the published requirements may receive £5,000 in recognition of their commitment.</p></div>
+ </div>
+ <p class="lh-muted">This is a proposed LinkHub enterprise scheme. It would require secure funding, transparent eligibility rules, fair assessment and an appeals process before launch. The assessment cannot guarantee a job.</p>`;
+ const funding=findSection(['funding','financial support','£5,000']);
+ if(funding)addTo(funding,'Commitment Reward',reward);
+
+ // Digital library: real, usable original learning material opens in a reading window.
+ const resources={
+  'Economics':[
+   ['Opportunity and inequality','Opportunity means having a fair chance to improve your life. Unequal access to education can prevent people from developing their skills. An enterprise such as LinkHub can help reduce this barrier by offering affordable learning.','Think of one barrier to education. Explain how LinkHub could reduce it.'],
+   ['Human capital','Human capital is the knowledge, skills and experience people gain through education and training. Developing human capital can improve productivity and employability.','Explain two ways education can increase a person’s future job opportunities.'],
+   ['Supply, demand and skills','Employers demand workers with particular skills. Education and training can help people develop the skills employers need.','Why might a shortage of trained workers make it harder for businesses to grow?']
+  ],
+  'Business':[
+   ['What is enterprise?','Enterprise involves identifying an opportunity, organising resources and taking considered risks to create value. LinkHub identifies unequal access to education as a problem and proposes a learning service to address it.','Identify the problem LinkHub is trying to solve and its proposed solution.'],
+   ['Social enterprise','A social enterprise aims to create social value while operating in a planned and sustainable way. LinkHub’s main social aim is to widen access to education and opportunity.','What is one social benefit and one possible cost of running LinkHub?'],
+   ['Business planning','A business plan explains the problem, target customers, resources, costs, activities and intended impact. LinkHub would need teachers, learning spaces, materials and reliable funding.','Name three resources LinkHub would need to operate.']
+  ],
+  'Mathematics':[
+   ['Percentages','A percentage is a value out of 100. To calculate 20% of 150, multiply 150 by 0.20. The answer is 30.','Calculate 15% of 200.'],
+   ['Averages','The mean is calculated by adding all values and dividing by how many values there are. For 4, 6 and 8, the mean is 6.','Find the mean of 5, 7, 9 and 11.'],
+   ['Reading data','When comparing data, check the units, the time period and the size of each group. A percentage and a raw number do not communicate the same thing.','Why should you check the size of a group before comparing percentages?']
+  ],
+  'English':[
+   ['Building an argument','A strong paragraph makes a point, supports it with evidence and explains why the evidence matters. This is often called Point, Evidence, Explanation.','Write one paragraph explaining why access to education matters.'],
+   ['Professional communication','Professional writing is clear, polite and organised. Use a suitable greeting, explain your purpose and finish with an appropriate closing.','Write a short professional email asking about a learning opportunity.']
+  ],
+  'Computer Science':[
+   ['Algorithms','An algorithm is a clear sequence of steps used to solve a problem. A good algorithm is logical, ordered and precise.','Write five steps for submitting an assignment online.'],
+   ['Digital safety','Use strong unique passwords, protect personal information and check that websites and messages are trustworthy before sharing information.','Give two ways to protect an online learning account.']
+  ]
+ };
+
+ const libraryContent=`
+ <p>Choose a subject and open an original learning resource. Each resource includes an explanation and a practice task.</p>
+ <div class="lh-cards" id="lh-library-list"></div>
+ <p class="lh-muted">These are starter resources for the prototype. More teacher-reviewed lessons, videos, books and references can be added as LinkHub develops.</p>`;
+ const independent=findSection(['independent learning','learning centre']);
+ if(independent){
+  addTo(independent,'Digital Library — Learning Resources',libraryContent);
+  const list=independent.querySelector('#lh-library-list');
+  if(list){
+   Object.entries(resources).forEach(([subject,items])=>{
+    const card=document.createElement('div');card.className='lh-card';
+    card.innerHTML='<h3>'+subject+'</h3>';
+    items.forEach((item,i)=>{
+     const b=document.createElement('button');b.className='lh-resource';b.textContent=item[0];
+     b.addEventListener('click',()=>openLesson(subject,item));
+     card.appendChild(b);
+    });
+    list.appendChild(card);
+   });
+  }
+ }
+
+ function openLesson(subject,item){
+  let modal=document.getElementById('lh-reader');
+  if(!modal){
+   modal=document.createElement('div');modal.id='lh-reader';modal.className='lh-modal';
+   modal.innerHTML='<div class="lh-modal-box" role="dialog" aria-modal="true"><button class="lh-btn" id="lh-close">Close</button><div id="lh-reader-content"></div></div>';
+   document.body.appendChild(modal);
+   modal.querySelector('#lh-close').onclick=()=>modal.style.display='none';
+   modal.addEventListener('click',e=>{if(e.target===modal)modal.style.display='none'});
+  }
+  modal.querySelector('#lh-reader-content').innerHTML='<p class="lh-muted">'+subject+'</p><h2>'+item[0]+'</h2><p>'+item[1]+'</p><h3>Practice task</h3><p>'+item[2]+'</p><textarea id="lh-answer" rows="4" placeholder="Write your answer here..."></textarea><button class="lh-btn gold" id="lh-save-answer">Save my answer</button><p id="lh-answer-status" class="lh-muted"></p>';
+  modal.style.display='flex';
+  modal.querySelector('#lh-save-answer').onclick=()=>{
+   const key='linkhubAnswers';
+   const saved=JSON.parse(localStorage.getItem(key)||'[]');
+   saved.push({subject,title:item[0],answer:modal.querySelector('#lh-answer').value,date:new Date().toLocaleDateString()});
+   localStorage.setItem(key,JSON.stringify(saved));
+   modal.querySelector('#lh-answer-status').textContent='Your answer has been saved on this device.';
+  };
+ }
+
+ // Career pathway.
+ const career=`
+ <p>Learning should lead towards real opportunities. Explore the steps from a course to a possible career.</p>
+ <div class="lh-cards">
+  <div class="lh-card"><h3>Explore</h3><p>Discover careers connected to your subject and research the qualifications they may require.</p></div>
+  <div class="lh-card"><h3>Build skills</h3><p>Develop subject knowledge, communication, teamwork and problem-solving.</p></div>
+  <div class="lh-card"><h3>Show your work</h3><p>Collect projects and examples in your Skills Portfolio.</p></div>
+  <div class="lh-card"><h3>Prepare for work</h3><p>Practise CV writing, interviews and professional communication.</p></div>
+ </div>
+ <p class="lh-muted">Career information is guidance, not a promise of employment. Requirements vary by job and location.</p>`;
+ const about=findSection(['about']);
+ if(about)addTo(about,'Career Pathway',career);
+ else if(independent)addTo(independent,'Career Pathway',career);
+
+ // Portfolio and progress review.
+ const dashboard=findSection(['dashboard','student dashboard']);
+ const portfolio=`
+ <p>Keep evidence of what you have learned. Your entries are saved in this browser on this device.</p>
+ <label>Project or skill title</label><input id="lh-portfolio-title" placeholder="e.g. Business plan project">
+ <label>What did you complete or learn?</label><textarea id="lh-portfolio-detail" rows="3" placeholder="Describe your work and skills..."></textarea>
+ <button class="lh-btn gold" id="lh-portfolio-save">Add to my portfolio</button>
+ <div id="lh-portfolio-items"></div>
+ <h3>Teacher progress review</h3>
+ <p>Suggested review areas: subject knowledge, completed work, consistency, communication, problem-solving and next steps towards employment.</p>
+ <p class="lh-muted">A teacher should give constructive feedback against clear criteria. Reviews should not promise that a student will get a job.</p>`;
+ const target=dashboard||independent;
+ if(target){
+  addTo(target,'Skills Portfolio & Progress Review',portfolio);
+  const area=target.querySelector('[data-lh="Skills Portfolio & Progress Review"]');
+  if(area){
+   const render=()=>{
+    const entries=JSON.parse(localStorage.getItem('linkhubPortfolio')||'[]');
+    area.querySelector('#lh-portfolio-items').innerHTML=entries.length?'<h3>My saved work</h3>'+entries.map(x=>'<div class="lh-card"><strong>'+escapeHtml(x.title)+'</strong><p>'+escapeHtml(x.detail)+'</p><small>'+x.date+'</small></div>').join(''):'<p class="lh-muted">Your portfolio is currently empty.</p>';
+   };
+   area.querySelector('#lh-portfolio-save').onclick=()=>{
+    const title=area.querySelector('#lh-portfolio-title').value.trim();
+    const detail=area.querySelector('#lh-portfolio-detail').value.trim();
+    if(!title||!detail){alert('Please enter a title and a description.');return;}
+    const entries=JSON.parse(localStorage.getItem('linkhubPortfolio')||'[]');
+    entries.unshift({title,detail,date:new Date().toLocaleDateString()});
+    localStorage.setItem('linkhubPortfolio',JSON.stringify(entries));
+    area.querySelector('#lh-portfolio-title').value='';
+    area.querySelector('#lh-portfolio-detail').value='';
+    render();
+   };
+   render();
+  }
+ }
+
+ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+})();
+</script>
+<script id="linkhub-map-funding-update">
+document.addEventListener("DOMContentLoaded", function () {
+
+  // Add an interactive example hub map
+  const hubPage = document.querySelector("#hubs") ||
+                  document.querySelector('[id*="hub"]');
+
+  if (hubPage && !document.querySelector("#linkhubInteractiveMap")) {
+    const section = document.createElement("section");
+    section.id = "linkhubInteractiveMap";
+    section.style.cssText = "margin:35px 0;padding:25px;border-radius:18px;background:#f5f0e5;color:#172943";
+
+    section.innerHTML = `
+      <h2>Explore our proposed hubs across Spain</h2>
+      <p>Choose a city to explore an example of what a LinkHub learning centre could look like.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;align-items:center">
+
+        <div style="background:#e8e4d9;border-radius:16px;padding:20px;text-align:center">
+          <h3>Spain Hub Map</h3>
+          <p style="font-size:13px">Select a city</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <button class="hubCity" data-city="Madrid">Madrid</button>
+            <button class="hubCity" data-city="Barcelona">Barcelona</button>
+            <button class="hubCity" data-city="Valencia">Valencia</button>
+            <button class="hubCity" data-city="Seville">Seville</button>
+            <button class="hubCity" data-city="Bilbao">Bilbao</button>
+            <button class="hubCity" data-city="Malaga">Malaga</button>
+          </div>
+          <p style="font-size:11px;color:#666;margin-top:12px">Illustrative proposed locations, not confirmed centres.</p>
+        </div>
+
+        <div id="hubExample" style="min-width:0">
+          <img id="hubPhoto"
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+          alt="Example of a modern learning hub"
+          style="width:100%;height:220px;object-fit:cover;border-radius:14px">
+          <h3 id="hubTitle">Madrid Learning Hub</h3>
+          <p id="hubDescription">A proposed modern learning centre with classrooms, computers, study spaces and areas for group projects.</p>
+          <p><strong>Example facilities:</strong> Teaching rooms, digital library, quiet study areas and collaborative spaces.</p>
+        </div>
+      </div>
+      <style>
+        #linkhubInteractiveMap .hubCity {
+          padding:12px 8px;border:1px solid #c5a45d;border-radius:9px;
+          background:#172943;color:white;font-weight:bold;cursor:pointer
+        }
+        #linkhubInteractiveMap .hubCity:hover,
+        #linkhubInteractiveMap .hubCity:focus {
+          background:#b58a3a;color:#172943
+        }
+      </style>
+    `;
+
+    hubPage.appendChild(section);
+
+    const examples = {
+      Madrid: {
+        title:"Madrid Learning Hub",
+        description:"A proposed central learning space with modern classrooms, computers, quiet study areas and collaborative project rooms."
+      },
+      Barcelona: {
+        title:"Barcelona Learning Hub",
+        description:"An example creative learning centre with flexible classrooms, digital resources and spaces for business and technology projects."
+      },
+      Valencia: {
+        title:"Valencia Learning Hub",
+        description:"A proposed welcoming centre with teaching rooms, a study library and practical learning spaces."
+      },
+      Seville: {
+        title:"Seville Learning Hub",
+        description:"An example learning centre designed for lessons, group activities, independent study and teacher support."
+      },
+      Bilbao: {
+        title:"Bilbao Learning Hub",
+        description:"A proposed modern centre with technology facilities, collaborative workspaces and quiet study areas."
+      },
+      Malaga: {
+        title:"Malaga Learning Hub",
+        description:"An example accessible learning space with classrooms, computers and areas for individual and group learning."
+      }
+    };
+
+    document.querySelectorAll("#linkhubInteractiveMap .hubCity").forEach(button => {
+      button.addEventListener("click", function() {
+        const city = this.dataset.city;
+        const example = examples[city];
+        document.querySelector("#hubTitle").textContent = example.title;
+        document.querySelector("#hubDescription").textContent = example.description;
+        document.querySelector("#hubPhoto").alt = "Illustrative modern LinkHub centre in " + city;
+        document.querySelector("#hubPhoto").src =
+          "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85";
+      });
+    });
+
+    document.querySelectorAll("#linkhubInteractiveMap .hubCity")[0]?.click();
+  }
+
+  // Correct the funding explanation: one £5,000 reward, not a budget breakdown
+  const fundingPage = document.querySelector("#funding") ||
+                      document.querySelector('[id*="funding"]');
+
+  if (fundingPage && !document.querySelector("#linkhubRewardCorrection")) {
+    const correction = document.createElement("section");
+    correction.id = "linkhubRewardCorrection";
+    correction.style.cssText = "margin:25px 0;padding:25px;border-radius:16px;background:#172943;color:white";
+
+    correction.innerHTML = `
+      <p style="color:#d8bd7a;font-weight:bold;letter-spacing:1px">LINKHUB COMMITMENT REWARD</p>
+      <h2 style="font-size:42px;color:#e3c477;margin:8px 0">£5,000</h2>
+      <h3>One reward for years of dedication</h3>
+      <p>Students who complete their LinkHub programme, lasting between 2 and 5 years depending on their course and level, may qualify for a single £5,000 reward.</p>
+      <p>At the end of the programme, their teacher assesses their commitment, progress and readiness to pursue employment. Students who meet the published eligibility criteria receive the reward in recognition of their dedication throughout the programme.</p>
+      <p><strong>This is not an annual payment or a breakdown of study expenses.</strong> It is one proposed payment of £5,000 after the programme.</p>
+      <p style="font-size:12px;color:#d8d2c5">Proposed LinkHub scheme. Eligibility rules, assessment standards and funding arrangements would need to be established before launch.</p>
+    `;
+
+    fundingPage.appendChild(correction);
+
+    // Hide an old illustrative breakdown if it contains the incorrect £1,200 transport figure
+    fundingPage.querySelectorAll("*").forEach(element => {
+      if (element.children.length === 0 &&
+          /1,?200/.test(element.textContent) &&
+          /transport/i.test(element.parentElement?.textContent || "")) {
+        const oldCard = element.closest(".card") ||
+                        element.closest(".grid") ||
+                        element.parentElement;
+        if (oldCard && oldCard !== fundingPage) oldCard.style.display = "none";
+      }
+    });
+  }
+});
+</script>
+<script id="linkhub-real-map-update">
+(function () {
+  function setupLinkHubMap() {
+    const hubPage = document.querySelector("#hubs");
+
+    if (!hubPage) {
+      console.error("Could not find the Hubs page (#hubs).");
+      return;
+    }
+
+    // Remove the previous city selector
+    document.querySelector("#linkhubInteractiveMap")?.remove();
+
+    // Remove any previous version of this map
+    document.querySelector("#linkhubRealMap")?.remove();
+
+    const section = document.createElement("section");
+    section.id = "linkhubRealMap";
+    section.style.cssText = "margin:30px 0;padding:24px;background:#f5f0e5;color:#172943;border-radius:18px";
+
+    section.innerHTML = `
+      <h2>Explore our proposed learning hubs</h2>
+      <p>Click a marker on the map to discover an example LinkHub centre in that city.</p>
+      <div id="linkhubMapCanvas" style="height:440px;width:100%;border-radius:14px;overflow:hidden;border:1px solid #d5c9ad"></div>
+      <p style="font-size:12px;color:#666;margin-top:10px">Locations are illustrative proposals. The buildings shown are example designs, not existing LinkHub centres.</p>
+      <div id="linkhubCityDetails" style="margin-top:20px"></div>
+    `;
+
+    hubPage.appendChild(section);
+
+    const cities = [
+      {
+        name:"Madrid",
+        coords:[40.4168,-3.7038],
+        image:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85",
+        description:"A proposed flagship learning hub with spacious classrooms, a digital learning area and collaborative project rooms."
+      },
+      {
+        name:"Barcelona",
+        coords:[41.3874,2.1686],
+        image:"https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85",
+        description:"An example creative learning centre with flexible teaching spaces, technology facilities and group study areas."
+      },
+      {
+        name:"Valencia",
+        coords:[39.4699,-0.3763],
+        image:"https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=85",
+        description:"A proposed welcoming hub with modern classrooms, quiet study rooms and a digital library."
+      },
+      {
+        name:"Seville",
+        coords:[37.3891,-5.9845],
+        image:"https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85",
+        description:"An example learning centre designed around teacher support, practical workshops and independent study."
+      },
+      {
+        name:"Bilbao",
+        coords:[43.2630,-2.9350],
+        image:"https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85",
+        description:"A proposed technology-focused hub with collaborative workspaces, computer facilities and project rooms."
+      },
+      {
+        name:"Malaga",
+        coords:[36.7213,-4.4214],
+        image:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85&sat=-35",
+        description:"An example centre with accessible classrooms, digital resources and spaces for individual learning."
+      }
+    ];
+
+    function showCity(city) {
+      document.querySelector("#linkhubCityDetails").innerHTML = `
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-items:center;background:white;padding:16px;border-radius:14px">
+          <img src="${city.image}" alt="Illustrative learning hub in ${city.name}" style="width:100%;height:230px;object-fit:cover;border-radius:12px">
+          <div>
+            <p style="color:#a27b34;font-weight:bold;letter-spacing:1px">PROPOSED LINKHUB CENTRE</p>
+            <h3 style="margin:5px 0">${city.name} Learning Hub</h3>
+            <p>${city.description}</p>
+            <p><strong>Example facilities:</strong> Teaching rooms, computers, study areas and collaborative spaces.</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function loadMap() {
+      if (!window.L) {
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+        document.head.appendChild(css);
+
+        const script = document.createElement("script");
+        script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+        script.onload = createMap;
+        script.onerror = function() {
+          document.querySelector("#linkhubMapCanvas").innerHTML =
+            "The map could not load. Please check your internet connection.";
+        };
+        document.head.appendChild(script);
+      } else {
+        createMap();
+      }
+    }
+
+    function createMap() {
+      if (section.dataset.mapLoaded === "yes") return;
+      section.dataset.mapLoaded = "yes";
+
+      const map = L.map("linkhubMapCanvas").setView([39.5,-3.7], 6);
+
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+        maxZoom: 18
+      }).addTo(map);
+
+      cities.forEach(city => {
+        const marker = L.marker(city.coords).addTo(map);
+        marker.bindTooltip(city.name);
+        marker.on("click", function() {
+          showCity(city);
+        });
+      });
+
+      showCity(cities[0]);
+
+      setTimeout(() => map.invalidateSize(), 300);
+
+      // Recalculate map size when the user opens the Hubs page
+      document.querySelectorAll('a[href="#hubs"],button[data-page="hubs"]').forEach(button => {
+        button.addEventListener("click", () => {
+          setTimeout(() => map.invalidateSize(), 350);
+        });
+      });
+    }
+
+    loadMap();
+  }
+
+  function removeOldFundingBreakdown() {
+    const fundingPage = document.querySelector("#funding");
+    if (!fundingPage) return;
+
+    const headings = [...fundingPage.querySelectorAll("h1,h2,h3,h4,h5,strong")];
+
+    headings.forEach(heading => {
+      if (heading.textContent.trim().toLowerCase() === "illustrative funding breakdown") {
+        const section = heading.closest("section") ||
+                        heading.closest(".card") ||
+                        heading.closest(".grid") ||
+                        heading.parentElement;
+
+        if (section && section !== fundingPage) section.remove();
+      }
+    });
+
+    // Remove any remaining exact heading text
+    [...fundingPage.querySelectorAll("*")].forEach(element => {
+      if (element.children.length === 0 &&
+          element.textContent.trim().toLowerCase() === "illustrative funding breakdown") {
+        element.remove();
+      }
+    });
+  }
+
+  function run() {
+    setupLinkHubMap();
+    removeOldFundingBreakdown();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", run);
+  } else {
+    run();
+  }
+})();
+</script>
+<script id="linkhub-remove-old-costs">
+(function () {
+  function removeOldCosts() {
+    const funding = document.querySelector("#funding");
+    if (!funding) return;
+
+    const elements = [...funding.querySelectorAll("*")];
+
+    const heading = elements.find(el =>
+      el.children.length === 0 &&
+      el.textContent.trim().toLowerCase() === "example eligible costs"
+    );
+
+    if (heading) {
+      let parent = heading.parentElement;
+
+      while (parent && parent !== funding) {
+        const content = parent.innerText || "";
+        if (
+          /illustrative funding breakdown/i.test(content) &&
+          /transport:\s*£?1,?200/i.test(content) &&
+          /books and materials:\s*£?800/i.test(content) &&
+          /equipment:\s*£?1,?500/i.test(content) &&
+          /other approved study costs:\s*£?1,?500/i.test(content)
+        ) {
+          parent.remove();
+          break;
+        }
+        parent = parent.parentElement;
+      }
+    }
+
+    // Remove any remaining exact old headings or cost breakdown text.
+    [...funding.querySelectorAll("*")].forEach(el => {
+      if (el.children.length === 0 &&
+          el.textContent.trim().toLowerCase() === "illustrative funding breakdown") {
+        const parent = el.closest(".card, article") || el.parentElement;
+        if (parent && parent !== funding) parent.remove();
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", removeOldCosts);
+  } else {
+    removeOldCosts();
+  }
+})();
+</script>
+<script id="linkhub-final-funding-cleanup">
+(function () {
+  function cleanFunding() {
+    const root = document.querySelector("#funding") || document.body;
+
+    const leaves = [...root.querySelectorAll("*")].filter(el =>
+      el.children.length === 0 &&
+      el.textContent.toLowerCase().includes("example eligible costs")
+    );
+
+    leaves.forEach(heading => {
+      let candidate = heading;
+
+      while (candidate && candidate !== root) {
+        const text = (candidate.innerText || candidate.textContent || "")
+          .toLowerCase()
+          .replace(/\s+/g, " ");
+
+        const hasOldBreakdown =
+          text.includes("example eligible costs") &&
+          text.includes("illustrative funding breakdown") &&
+          text.includes("transport") &&
+          text.includes("books") &&
+          text.includes("equipment") &&
+          text.includes("other approved study costs") &&
+          text.includes("5,000");
+
+        if (hasOldBreakdown) {
+          candidate.remove();
+          break;
+        }
+
+        candidate = candidate.parentElement;
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", cleanFunding);
+  } else {
+    cleanFunding();
+  }
+})();
+</script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
