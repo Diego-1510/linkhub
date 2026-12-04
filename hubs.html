@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="LinkHub connects people to accessible education and opportunity."><title>LinkHub | Our Hubs</title><link rel="stylesheet" href="assets/style.css"></head><body>
+<header><nav class="nav"><a class="logo" href="index.html">Link<span>Hub</span></a><button class="menu-btn" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">Menu ☰</button><div class="navlinks" id="navLinks"><a href="hubs.html" aria-current="page">OUR HUBS</a><a href="programme.html">PROGRAMME</a><a href="learning.html">LEARNING</a><a href="teachers.html">TEACHERS</a><a href="impact.html">OUR IMPACT</a><a href="support.html">SUPPORT</a><a href="about.html">ABOUT</a><a href="contact.html">CONTACT</a></div></nav></header>
+<main><section class="soft" id="hubs">
+<div class="container">
+<div class="section-head">
+<div class="kicker">Our proposed locations</div>
+<h2>Find a LinkHub</h2>
+<p>Explore the proposed learning hub locations in Spain and Luxembourg. These are planned locations for the LinkHub concept, not currently operating centres.</p>
+</div>
+<div class="searchbar">
+<input aria-label="Search hubs" id="hubSearch" placeholder="Search by city or subject..." type="search"/>
+<select aria-label="Filter by country" id="countryFilter">
+<option value="all">All countries</option>
+<option value="Spain">Spain</option>
+<option value="Luxembourg">Luxembourg</option>
+</select>
+<select aria-label="Filter by subject" id="subjectFilter">
+<option value="all">All subjects</option>
+<option>Economics</option><option>Business</option><option>Mathematics</option>
+<option>Languages</option><option>Computer Science</option><option>English</option><option>Sciences</option>
+</select>
+</div>
+<div id="lh-map" aria-label="Interactive map of proposed LinkHub locations"></div>
+  <div class="grid" id="hubList">
+<article class="card hub-card" data-city="Madrid" data-country="Spain" data-subject="Economics Business Mathematics Languages">
+<span class="tag">Spain</span><h3>Madrid</h3><p>Proposed central learning hub with access to a broad range of academic subjects.</p><div><span class="tag">Economics</span><span class="tag">Business</span><span class="tag">Mathematics</span></div>
+</article>
+<article class="card hub-card" data-city="Barcelona" data-country="Spain" data-subject="Business Languages Computer Science">
+<span class="tag">Spain</span><h3>Barcelona</h3><p>Proposed learning hub focused on academic development and digital skills.</p><div><span class="tag">Business</span><span class="tag">Languages</span><span class="tag">Computing</span></div>
+</article>
+<article class="card hub-card" data-city="Valencia" data-country="Spain" data-subject="Sciences Mathematics English">
+<span class="tag">Spain</span><h3>Valencia</h3><p>Proposed hub offering a supportive environment for structured learning.</p><div><span class="tag">Sciences</span><span class="tag">Mathematics</span><span class="tag">English</span></div>
+</article>
+<article class="card hub-card" data-city="Seville" data-country="Spain" data-subject="Languages Economics Business">
+<span class="tag">Spain</span><h3>Seville</h3><p>Proposed hub supporting language development and enterprise learning.</p><div><span class="tag">Languages</span><span class="tag">Economics</span><span class="tag">Business</span></div>
+</article>
+<article class="card hub-card" data-city="Zaragoza" data-country="Spain" data-subject="Mathematics Sciences Computer Science">
+<span class="tag">Spain</span><h3>Zaragoza</h3><p>Proposed hub with an emphasis on analytical and technical subjects.</p><div><span class="tag">Mathematics</span><span class="tag">Sciences</span><span class="tag">Computing</span></div>
+</article>
+<article class="card hub-card" data-city="Malaga" data-country="Spain" data-subject="English Business Languages">
+<span class="tag">Spain</span><h3>Malaga</h3><p>Proposed hub combining communication, language and business learning.</p><div><span class="tag">English</span><span class="tag">Business</span><span class="tag">Languages</span></div>
+</article>
+<article class="card hub-card" data-city="Luxembourg City" data-country="Luxembourg" data-subject="Economics Business Languages Computer Science">
+<span class="tag">Luxembourg</span><h3>Luxembourg City</h3><p>Proposed central Luxembourg learning hub with collaborative study spaces.</p><div><span class="tag">Economics</span><span class="tag">Business</span><span class="tag">Languages</span></div>
+</article>
+<article class="card hub-card" data-city="Esch-sur-Alzette" data-country="Luxembourg" data-subject="Business Mathematics English Computer Science">
+<span class="tag">Luxembourg</span><h3>Esch-sur-Alzette</h3><p>Proposed southern learning hub with a focus on technology and group learning.</p><div><span class="tag">Business</span><span class="tag">Mathematics</span><span class="tag">Computing</span></div>
+</article>
+<article class="card hub-card" data-city="Differdange" data-country="Luxembourg" data-subject="Languages Economics Mathematics">
+<span class="tag">Luxembourg</span><h3>Differdange</h3><p>Proposed south-western learning hub with flexible teaching spaces.</p><div><span class="tag">Languages</span><span class="tag">Economics</span><span class="tag">Mathematics</span></div>
+</article>
+<article class="card hub-card" data-city="Dudelange" data-country="Luxembourg" data-subject="Business English Sciences Languages">
+<span class="tag">Luxembourg</span><h3>Dudelange</h3><p>Proposed southern learning hub with digital resources and student support.</p><div><span class="tag">Business</span><span class="tag">English</span><span class="tag">Sciences</span></div>
+</article>
+</div>
+<p class="notice hidden" id="hubEmpty">No hubs match your search. Try another city or subject.</p>
+</div>
+</section>
+<div id="lh-detail" aria-hidden="true"><div id="lh-detail-box"><img id="lh-detail-img" alt="Proposed LinkHub city"><h2 id="lh-detail-title"></h2><p id="lh-detail-text"></p><a id="lh-detail-maplink" class="lh-map-link" target="_blank" rel="noopener">Open this city in Google Maps</a><br><button id="lh-detail-close" type="button">Back to hubs</button></div></div></main>
+<footer><div class="container"><div><a class="logo" href="index.html" style="color:white">Link<span>Hub</span></a><p>Connecting people to opportunity.</p></div><div><p><a href="about.html">Our mission</a> · <a href="hubs.html">Our hubs</a> · <a href="impact.html">Our impact</a> · <a href="contact.html">Contact</a></p><p>© 2026 LinkHub · Proposed education enterprise concept</p></div></div></footer>
+<script src="assets/app.js" defer></script></body></html>
