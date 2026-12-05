@@ -1,4 +1,4 @@
-LINKHUB V7 — START HERE
+LINKHUB V8 — START HERE
 English · Français · Deutsch · Español
 
 OPEN THE WEBSITE
@@ -11,7 +11,14 @@ CONNECTED PLATFORM
 https://linkhub-learning-network.st-georges-2513.chatgpt.site
 This separate hosted version is private to the owner initially. It supports sign-in, saved account records, an organiser inbox and session bookings. Your existing GitHub Pages address has not been replaced by this download.
 
-WHERE TO FIND THE NEW FEATURES
+NEW IN V8
+- Support: create a personal starting plan; choose your city, study language, time, interests and barriers.
+- Learning: build, preview, print and download complete offline lesson packs.
+- Impact: explore proposed funding, workshop income, funding gaps and yearly cash flow.
+- About: prepare real feedback, download a testing worksheet and keep a local research notebook.
+- All new features and downloads work in English, French, German and Spanish.
+
+WHERE TO FIND THE FEATURES
 - Top bar: change between English, French, German and Spanish.
 - Present the idea: ten slides, speaker notes, keyboard controls and Print all slides.
 - Our hubs: six Spanish and four Luxembourg cities, real local photographs, searchable subjects, city details and a virtual tour.
@@ -21,8 +28,11 @@ WHERE TO FIND THE NEW FEATURES
 - Impact: cost model, pilot/network scenarios and text export.
 - Support: proposed reward explanation and readiness checklist.
 
+RESEARCH FINDINGS
+No learner research results have been invented. The public section starts empty. After real tests, the notebook can prepare an approved anonymous publication file. Read the README before publishing findings. Never upload a private notebook backup to GitHub.
+
 WHAT WORKS WITHOUT A SERVER
-All pages, photographs, language switching, presentation, virtual tour, lessons, quizzes, planner, pathway finder, calculator, local drafts, backup and printable learning records.
+All new support plans, study packs, funding scenarios and local research notes, plus all pages, photographs, language switching, presentation, virtual tour, lessons, quizzes, planner, pathway finder, calculator, local drafts, backup and printable learning records.
 
 WHAT NEEDS THE CONNECTED PLATFORM
 Signing in, saving across devices, submitting interest, sending enquiries or messages, organiser replies, publishing sessions and booking available places. Nothing is sent merely by preparing a local draft.
