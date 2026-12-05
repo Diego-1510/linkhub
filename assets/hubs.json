@@ -1,0 +1,152 @@
+[
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "country": "Spain",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "focus": "Ideas into enterprise",
+    "subjects": [
+      "Economics",
+      "Business",
+      "Mathematics"
+    ],
+    "description": "A proposed meeting place for ambitious ideas, practical economics and confident next steps.",
+    "facility": "Shared study rooms, a small enterprise studio and a quiet mentoring space."
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "country": "Spain",
+    "lat": 41.3874,
+    "lon": 2.1686,
+    "focus": "Create. Connect. Build.",
+    "subjects": [
+      "Computing",
+      "Business",
+      "Languages"
+    ],
+    "description": "A proposed hub for digital creativity, communication and collaborative learning.",
+    "facility": "Device loans, a digital project room and flexible language workshops."
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "country": "Spain",
+    "lat": 39.4699,
+    "lon": -0.3763,
+    "focus": "Curiosity meets practice",
+    "subjects": [
+      "Sciences",
+      "Mathematics",
+      "English"
+    ],
+    "description": "A proposed space to strengthen scientific thinking and turn questions into practical projects.",
+    "facility": "A supervised project studio, study tables and small-group teaching rooms."
+  },
+  {
+    "id": "seville",
+    "name": "Seville",
+    "country": "Spain",
+    "lat": 37.3891,
+    "lon": -5.9845,
+    "focus": "Confidence through connection",
+    "subjects": [
+      "Languages",
+      "Economics",
+      "Business"
+    ],
+    "description": "A proposed home for language confidence, enterprise and a strong sense of belonging.",
+    "facility": "Conversation rooms, enterprise workshops and one-to-one guidance."
+  },
+  {
+    "id": "zaragoza",
+    "name": "Zaragoza",
+    "country": "Spain",
+    "lat": 41.6488,
+    "lon": -0.8891,
+    "focus": "Skills that solve problems",
+    "subjects": [
+      "Mathematics",
+      "Sciences",
+      "Computing"
+    ],
+    "description": "A proposed hub for analytical thinking, digital fluency and hands-on problem solving.",
+    "facility": "A computing studio, project workspaces and supported independent study."
+  },
+  {
+    "id": "malaga",
+    "name": "Málaga",
+    "country": "Spain",
+    "lat": 36.7213,
+    "lon": -4.4214,
+    "focus": "Find your voice",
+    "subjects": [
+      "English",
+      "Business",
+      "Languages"
+    ],
+    "description": "A proposed place to develop communication skills, explore enterprise and plan what comes next.",
+    "facility": "Language workshops, presentation practice and a mentoring lounge."
+  },
+  {
+    "id": "luxembourg-city",
+    "name": "Luxembourg City",
+    "country": "Luxembourg",
+    "lat": 49.6116,
+    "lon": 6.1319,
+    "focus": "A meeting place for possibility",
+    "subjects": [
+      "Economics",
+      "Business",
+      "Languages"
+    ],
+    "description": "A proposed central hub connecting independent study, multilingual guidance and practical opportunities.",
+    "facility": "Accessible study rooms, a device library and a space for community events."
+  },
+  {
+    "id": "esch-sur-alzette",
+    "name": "Esch-sur-Alzette",
+    "country": "Luxembourg",
+    "lat": 49.4958,
+    "lon": 5.9806,
+    "focus": "Build your digital future",
+    "subjects": [
+      "Computing",
+      "Business",
+      "Mathematics"
+    ],
+    "description": "A proposed southern hub for digital skills, teamwork and learning through projects.",
+    "facility": "Shared computers, collaborative project tables and teacher-led workshops."
+  },
+  {
+    "id": "differdange",
+    "name": "Differdange",
+    "country": "Luxembourg",
+    "lat": 49.5242,
+    "lon": 5.8914,
+    "focus": "A practical route forward",
+    "subjects": [
+      "Languages",
+      "Economics",
+      "Mathematics"
+    ],
+    "description": "A proposed local hub making foundation skills and individual support easier to reach.",
+    "facility": "Flexible classrooms, quiet study areas and practical skills sessions."
+  },
+  {
+    "id": "dudelange",
+    "name": "Dudelange",
+    "country": "Luxembourg",
+    "lat": 49.4806,
+    "lon": 6.0875,
+    "focus": "Learning with your community",
+    "subjects": [
+      "Business",
+      "English",
+      "Sciences"
+    ],
+    "description": "A proposed community hub bringing guided learning and a welcoming place to study closer to home.",
+    "facility": "Small-group rooms, digital resources and individual learning support."
+  }
+]

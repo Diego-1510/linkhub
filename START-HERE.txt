@@ -1,0 +1,37 @@
+LINKHUB V7 — START HERE
+English · Français · Deutsch · Español
+
+OPEN THE WEBSITE
+1. Extract the whole ZIP (right-click it, then choose Extract All on Windows).
+2. Open the extracted folder.
+3. Double-click index.html.
+Keep the assets folder beside the HTML files. Do not open a single HTML file still inside the ZIP.
+
+CONNECTED PLATFORM
+https://linkhub-learning-network.st-georges-2513.chatgpt.site
+This separate hosted version is private to the owner initially. It supports sign-in, saved account records, an organiser inbox and session bookings. Your existing GitHub Pages address has not been replaced by this download.
+
+WHERE TO FIND THE NEW FEATURES
+- Top bar: change between English, French, German and Spanish.
+- Present the idea: ten slides, speaker notes, keyboard controls and Print all slides.
+- Our hubs: six Spanish and four Luxembourg cities, real local photographs, searchable subjects, city details and a virtual tour.
+- Learning: 12 lessons, six quizzes, prepared study help, a weekly planner and pathway finder.
+- My LinkHub on Learning: profile, application draft, session/message drafts, progress, saved plan, learning record, backup and restore.
+- Stay connected on Learning: account inbox, published guidance sessions, AI tutor connection and organiser tools.
+- Impact: cost model, pilot/network scenarios and text export.
+- Support: proposed reward explanation and readiness checklist.
+
+WHAT WORKS WITHOUT A SERVER
+All pages, photographs, language switching, presentation, virtual tour, lessons, quizzes, planner, pathway finder, calculator, local drafts, backup and printable learning records.
+
+WHAT NEEDS THE CONNECTED PLATFORM
+Signing in, saving across devices, submitting interest, sending enquiries or messages, organiser replies, publishing sessions and booking available places. Nothing is sent merely by preparing a local draft.
+
+AI STATUS
+The live AI integration is built but requires an authorised OpenAI API connection. Until that is enabled, the prepared lesson helper works. An API key must never be added to public GitHub files.
+
+ABOUT THE PROPOSAL
+The hubs, two-to-five-year programme, funding and qualifications are proposed. A website practice record is not an accredited degree or proof of completing the full programme. The £5,000 is a proposed one-off completion reward, not an annual payment or an activated payment service.
+
+UPDATING YOUR EXISTING GITHUB PAGES SITE
+Upload the CONTENTS of the extracted folder into the existing repository: the nine HTML files and the entire assets folder together. index.html belongs at the repository root. Read README.md for the technical notes and credits. The connected hosted service is separate; GitHub Pages serves the downloadable website files.
